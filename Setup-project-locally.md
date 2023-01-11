@@ -17,6 +17,8 @@ Executable binaries are available for download on the [GitHub Releases page](htt
 
 To make it easier to run, put the path to the binary into your `PATH`.
 
+Go to the [full guide](https://rust-lang.github.io/mdBook/guide/creating.html) to find other ways of downloading `mdbook`.
+
 ## Clone repository
 
 To download the project, use the following command:
