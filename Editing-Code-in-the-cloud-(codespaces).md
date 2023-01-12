@@ -18,6 +18,8 @@ This approach is an alternative to setting the project up on your local machine,
 
 GitHub now automatically sets up your codespace. The codespace is essentially a virtual machine with everything installed and configured that you need to work with this project.
 
+![setup](https://i.imgur.com/8zrXOTc.png)
+
 This process takes about 2 minutes for the first time. Once the setup is done, it opens an instance of Visual Studio Code in your browser, with the project opened. You can now get started!
 
 ![image](https://user-images.githubusercontent.com/73871477/212015417-7a6a5ae2-62ae-4f5d-9a46-9edc61dcc7bc.png)
