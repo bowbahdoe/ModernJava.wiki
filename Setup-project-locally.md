@@ -3,7 +3,7 @@
 This tutorial shows how to download, setup and start the **ModernJava** project locally on your machine.
 
 Alternatively, you can also work directly in the cloud, for free, and get started in just a few seconds. See:
-* [[Code in the cloud (codespaces)]]
+* [[Editing Code in the cloud (codespaces)]]
 
 ## Prerequisites
 * Your favorite text editor, e.g. [Vim](https://www.vim.org)
