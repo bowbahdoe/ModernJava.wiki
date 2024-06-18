@@ -1,6 +1,6 @@
 # Welcome to the ModernJava project! ![](https://i.imgur.com/flystC6.png)
 
-First off, thank you for considering contributing to ModernJava. :tada:
+First off, thank you for considering contributing to ModernJava. 
 
 ModernJava is an open-source project, and we love to receive contributions from our community — **you**! There are many ways to contribute, from writing tutorials, improving the documentation, submitting typo reports and topic requests or writing topics which can be incorporated into ModernJava itself.
 
